@@ -1,0 +1,4 @@
+nam = "Banglish"
+bochor = 2024
+likho nam + " programming"
+likho bochor + 1
